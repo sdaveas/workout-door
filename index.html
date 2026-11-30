@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Workout Companion</title>
+    <link rel="canonical" href="https://sdaveas.github.io/workout-companion/" />
+    <link rel="icon" href="https://sdaveas.github.io/workout-companion/favicon.ico" />
+    <style>
+      body { font: 16px/1.5 system-ui, sans-serif; margin: 4rem auto; max-width: 30rem; padding: 0 1rem; }
+    </style>
+    <script>
+      // A browser keeps IndexedDB per origin (scheme + host), and the app stores
+      // everything there. Its data lives on github.io, so this address is only a
+      // door: the pretty name forwards, the hash route rides along.
+      location.replace(
+        'https://sdaveas.github.io/workout-companion/' + location.search + location.hash,
+      );
+    </script>
+  </head>
+  <body>
+    <p>
+      Workout Companion is at
+      <a href="https://sdaveas.github.io/workout-companion/">sdaveas.github.io/workout-companion</a>.
+    </p>
+  </body>
+</html>
